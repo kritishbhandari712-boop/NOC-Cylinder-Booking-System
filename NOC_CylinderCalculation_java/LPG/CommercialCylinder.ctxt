@@ -1,0 +1,17 @@
+#BlueJ class context
+comment0.target=CommercialCylinder
+comment1.params=Booking_ID\ cylinderId\ cylinderType\ basePrice\ weight\ month\ businessLicense\ quantity
+comment1.target=CommercialCylinder(java.lang.String,\ java.lang.String,\ java.lang.String,\ double,\ double,\ java.lang.String,\ java.lang.String,\ int)
+comment2.params=
+comment2.target=java.lang.String\ getbusinessLicense()
+comment3.params=
+comment3.target=int\ getquantity()
+comment4.params=businessLicense
+comment4.target=void\ setbusinessLicense(java.lang.String)
+comment5.params=quantity
+comment5.target=void\ setquantity(int)
+comment6.params=
+comment6.target=double\ calculateFinalPrice()
+comment7.params=
+comment7.target=void\ display()
+numComments=8
